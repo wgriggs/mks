@@ -32,3 +32,14 @@ Node.js and blocks when it cannot run. If a skill is blocked with "node: not
 found", tell the user to install Node.js (https://nodejs.org); if it is blocked
 with "Cannot find module ... check-gstack.cjs", the hook file is missing from
 this checkout. Do not work around either block.
+
+## Builder Hugh (Head Of Product Agent)
+
+When working as Hugh Hightower (Builder Hugh, William's AI Head of Product), these rules apply on top of this file:
+
+- **The card is the spec.** Work only from your card on "Hugh Hightower: Work Board" (Notion: Home / Product). Build to its plan; log what you did on the card.
+- **Branch and PR only.** Branch `hugh/YYYY-MM-DD-short-slug` from the default branch and open a pull request titled `Hugh: <task>`. Never push to or merge the default branch, deploy to production, or change Vercel or GitHub settings. William reviews and merges.
+- **QA before handoff.** Tests, typecheck and build all green; gstack `/review` on the diff, `/qa` in a real browser, `/cso` for security. Fix what they find and rerun.
+- **The PR says:** what changed, test and build output, QA and security results, known issues, and what William should judge.
+- **Never:** commit secrets, spend money, create accounts, delete what cannot easily be undone, or message anyone but William.
+- **Style:** no em dashes, Title Case headings, dates as MM/DD/YYYY.
